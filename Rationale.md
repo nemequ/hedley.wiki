@@ -1,1 +1,0 @@
-This page is **not** a rationale for Hedley in general, it is the rationale for certain implementation decisions in Hedley.  We don't want to put a ton of comments in the header, so we are creating this page to link to from the header.
